@@ -1,0 +1,2 @@
+# Agrinode-Frontend
+FOKUS PADA TAMPILAN  APLIKASI AGRINODE 
